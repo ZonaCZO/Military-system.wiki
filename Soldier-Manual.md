@@ -6,6 +6,11 @@ PDA for rapid tactical communication.
 * **Auto-Login:** Creates a session file after the first login. You can reboot the tablet (Ctrl+R) and return to combat immediately.
 * **Tactical Menu:** Uses hotkeys instead of typing text.
 
+## Install
+* **`1`**. Download commander pack in downloader.
+* **`2`**. Run `pda.lua`.
+* **`3`**. Put tab into disk drive.
+
 ## Menus and Buttons
 ### Main Screen
 * **`1` (ALERTS)**: Go to the combat reports menu.
