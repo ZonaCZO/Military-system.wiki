@@ -4,7 +4,7 @@ The server is the brain of the system. It should run 24/7 (a Chunk Loader is rec
 
 ## Installation
 1. Place an **Advanced Computer** and a **Modem** (Wireless or Ender).
-2. Download the `resistance_core.lua` file.
+2. Download the servers file from downloader.
 3. Enter a unique **Network ID** upon first launch.
    * *All clients must know this ID to connect to your network.*
 
