@@ -1,6 +1,6 @@
-# Open Tactical System (OTS)
+# Military Strategic System (MSS)
 
-**OTS** is an open-source tactical system for the *ComputerCraft* (Minecraft) mod. It allows for the coordination of player actions, task distribution, and secure communication within squads.
+**MSS** is an open-source tactical system for the *ComputerCraft* (Minecraft) mod. It allows for the coordination of player actions, task distribution, and secure communication within squads.
 
 Perfect for RP servers, Factions wars, and organized team games.
 
