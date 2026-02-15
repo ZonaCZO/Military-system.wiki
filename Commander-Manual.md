@@ -1,6 +1,6 @@
 # Commander Tablet
 
-Terminal for combat coordination. Accessible only to users with the `COMMANDER` role.
+Terminal for combat coordination. Accessible only to users with the `COMMANDER` and `GENERAL` role.
 
 ## Features
 * **Log Viewer:** View reports from your squad and global alerts.
