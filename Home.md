@@ -15,7 +15,7 @@ Perfect for RP servers, Factions wars, and organized team games.
 * **[Central Core](Server-Manual)**: The system's core. Handles routing, account storage, and squad registration.
 
 ### 📱 Clients
-* **[Commander Terminal](Commander-Manual)**: Officer's tablet. Allows issuing orders, changing the combat objective, and messaging the global channel.
+* **[Operaion System](Commander-Manual)**: Operating system with PDA patch programs, and programs for the general and commanders.
 * **[Field PDA](Soldier-Manual)**: Soldier's PDA. Simplified interface with large buttons for one-click reports (Enemy, Medic, Clear).
 
 ### 🛠 Utilities
