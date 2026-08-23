@@ -1,20 +1,20 @@
 # MSOS Wiki
 
-**MSOS (Military Support Operating System)** - система для ComputerCraft/CC:Tweaked, которая объединяет центральный сервер, командные компьютеры, PDA/карманные компьютеры, чат отрядов, архив логов, карту фронтов и вспомогательные тактические программы.
+**MSOS (Military Support Operating System)** is a system for ComputerCraft/CC:Tweaked that integrates a central server, command computers, PDAs/handheld computers, squad chat, log archive, front map, and auxiliary tactical programs.
 
-Основная документация:
+Main documentation:
 
 - [[MSOS System|MSOS-System]]
 
-Быстрая установка:
+Quick installation:
 
 ```lua
 wget run https://raw.githubusercontent.com/ZonaCZO/Military-system/main/install/install.lua
 ```
 
-После запуска установщик предложит выбрать тип устройства:
+After launching, the installer will prompt you to select the device type:
 
-1. **Command PC (HQ / MSOS)** - клиентская система для командования.
-2. **Central Server (Core)** - центральный сервер сети.
+1. **Command PC (HQ / MSOS)** - client system for command.
+2. **Central Server (Core)** - central network server.
 
-Для работы сети всем устройствам нужен одинаковый **Network ID** и одинаковый **Encryption Key**.
+For network operation, all devices require the same **Network ID** and the same **Encryption Key**.
